@@ -69,6 +69,18 @@ export function MenuPage() {
       <PreviewBadge />
       <HomeDashboard />
 
+      <div className="mx-auto flex w-full max-w-[1180px] justify-center px-7 pt-4">
+        <button
+          type="button"
+          onClick={() => navigate("/battle-box")}
+          className="inline-flex min-h-12 items-center justify-center gap-3 rounded-xl border border-emerald-300/25 bg-emerald-950/35 px-6 py-3 text-sm font-semibold text-emerald-100 shadow-lg shadow-emerald-950/20 transition hover:border-emerald-200/45 hover:bg-emerald-900/45"
+        >
+          <span aria-hidden="true">⚔</span>
+          Pioneer Battle Box Arena
+          <span aria-hidden="true" className="text-emerald-300">→</span>
+        </button>
+      </div>
+
       <div className="mx-auto flex w-full max-w-[1180px] flex-col items-center gap-4 px-7 pb-12">
         <button
           onClick={() => setLoadModalOpen(true)}
