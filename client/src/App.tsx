@@ -29,6 +29,9 @@ const GamePage = lazy(() =>
 const GameSetupPage = lazy(() =>
   import("./pages/GameSetupPage").then((m) => ({ default: m.GameSetupPage })),
 );
+const BattleBoxPage = lazy(() =>
+  import("./pages/BattleBoxPage").then((m) => ({ default: m.BattleBoxPage })),
+);
 const MultiplayerPage = lazy(() => import("./pages/MultiplayerPage").then((m) => ({ default: m.MultiplayerPage })));
 const DeckBuilderPage = lazy(() => import("./pages/DeckBuilderPage").then((m) => ({ default: m.DeckBuilderPage })));
 const MyDecksPage = lazy(() => import("./pages/MyDecksPage").then((m) => ({ default: m.MyDecksPage })));
@@ -140,6 +143,7 @@ function AppContent() {
               out-of-match surface; /game/:id stays full-screen outside it. */}
           <Route element={<AppShell />}>
             <Route path="/" element={<DevStrict><MenuPage /></DevStrict>} />
+            <Route path="/battle-box" element={<DevStrict><BattleBoxPage /></DevStrict>} />
             <Route path="/setup" element={<DevStrict><GameSetupPage /></DevStrict>} />
             <Route path="/multiplayer" element={<DevStrict><MultiplayerPage /></DevStrict>} />
             <Route path="/my-decks" element={<DevStrict><MyDecksPage /></DevStrict>} />
